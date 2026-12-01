@@ -2,7 +2,7 @@
 [obligation=informative]
 == Crawlable catalogs and static STAC catalogs
 
-This clause compares crawlable catalogs of OGC API - Records with static STAC catalogs and explains how to publish one set of static files for both ecosystems.
+This clause compares crawlable catalogs of OGC API - Records with static STAC catalogs and explains how to publish one set of static files for both ecosystems. jhaskjhflksajdhf
 
 [[sc_static-catalogs_terminology]]
 === Terminology

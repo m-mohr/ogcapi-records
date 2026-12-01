@@ -17,6 +17,7 @@ Records of OGC API - Records and STAC Items are both GeoJSON Features that descr
 * https://github.com/stac-extensions/scientific[Scientific Citation] (`sci:`)
 * https://github.com/stac-extensions/table[Table] (`table:`)
 * https://github.com/stac-extensions/version[Versioning Indicators]
+* Test 123
 
 Some of these extensions describe aspects that OGC API - Records - Part 1: Core does not address, for example the Datacube extension, which describes the dimensions and variables of a data cube.
 
