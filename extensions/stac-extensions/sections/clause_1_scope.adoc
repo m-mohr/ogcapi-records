@@ -4,6 +4,7 @@ Records of OGC API - Records and STAC Items are both GeoJSON Features that descr
 
 * https://github.com/stac-extensions/classification[Classification] (`classification:`)
 * https://github.com/stac-extensions/datacube[Datacube] (`cube:`)
+* asfasdfasdf
 * https://github.com/stac-extensions/eo[Electro-Optical] (`eo:`)
 * https://github.com/stac-extensions/file[File Info] (`file:`)
 * https://github.com/stac-extensions/forecast[Forecast] (`forecast:`)
